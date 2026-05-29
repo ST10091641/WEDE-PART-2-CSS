@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>For The People | Get Involved — Volunteer or Sponsor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --deep-forest: #1E3A2F;
+            --earth: #8B5A2B;
+            --clay: #C77D4A;
+            --sand: #E9DFD3;
+            --cream: #FCF7F0;
+            --shadow-md: 0 12px 28px rgba(0,0,0,0.08);
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--cream);
+            color: #2c2b28;
+        }
+        h1, h2, .navbar a, .btn-submit {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+        .navbar {
+            background: white;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0 32px;
+        }
+        .nav-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        .logo h2 {
+            color: var(--deep-forest);
+            font-size: 1.8rem;
+        }
+        .logo p {
+            font-size: 0.8rem;
+            color: var(--earth);
+            font-weight: 600;
+        }
+        .navbar a {
+            font-weight: 600;
+            text-decoration: none;
+            margin-left: 28px;
+            color: #2d4a3b;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 6px;
+        }
+        .navbar a:hover, .navbar a.active {
+            color: var(--deep-forest);
+            border-bottom-color: var(--deep-forest);
+        }
+        @media (max-width: 750px) {
+            .nav-container { flex-direction: column; gap: 12px; text-align: center; }
+            .navbar a { margin: 0 12px; }
+        }
+        .form-card {
+            max-width: 780px;
+            margin: 48px auto;
+            background: white;
+            border-radius: 56px;
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+        }
+        .form-group {
+            margin-bottom: 24px;
+        }
+        .form-group label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            display: block;
+            color: #2b3b2c;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: 34px;
+            border: 1px solid #ddd2c2;
+            background: #fffefc;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--clay);
+        }
+        .btn-submit {
+            width: 100%;
+            background: var(--deep-forest);
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 60px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-submit:hover {
+            background: var(--earth);
+        }
+        footer {
+            background: var(--deep-forest);
+            color: #e2dcd0;
+            text-align: center;
+            padding: 28px 20px;
+            margin-top: 2rem;
+        }
+        .status-msg {
+            margin-top: 16px;
+            font-weight: 500;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>🌱 For The People</h2>
+                <p>Garden Maintenance · Food Justice</p>
+            </div>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="enquiry.html" class="active">Get Involved</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="form-card">
+            <h1 style="color: #2c6e2f;">Join the Movement 🌿</h1>
+            <p>Volunteer your time, become a sponsor, or apply for our training programs.</p>
+            <form id="involvementForm">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="fullName" required placeholder="e.g., Lerato Dlamini">
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" id="emailAddress" required placeholder="hello@example.com">
+                </div>
+                <div class="form-group">
+                    <label>I want to...</label>
+                    <select id="inquiryType">
+                        <option value="volunteer">Volunteer (gardening/events)</option>
+                        <option value="sponsor">Become a sponsor / donor</option>
+                        <option value="employee">Enquire about employment</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message / Skills / Interest</label>
+                    <textarea id="userMessage" rows="4" placeholder="Tell us why you'd like to support community gardening..."></textarea>
+                </div>
+                <button type="button" id="sendEnquiryBtn" class="btn-submit">Send Enquiry <i class="fas fa-leaf"></i></button>
+                <p style="margin-top:16px; font-size:0.8rem;">We'll reach out within 48 hours. Thank you for growing with us!</p>
+                <div id="formStatus" class="status-msg"></div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>For The People NPO — Volunteer. Sponsor. Grow.</p>
+    </footer>
+
+    <script>
+        document.getElementById('sendEnquiryBtn').addEventListener('click', function() {
+            const name = document.getElementById('fullName').value;
+            const email = document.getElementById('emailAddress').value;
+            if (!name || !email) {
+                document.getElementById('formStatus').innerHTML = '<span style="color:#b1624b;">Please fill name and email.</span>';
+                return;
+            }
+            document.getElementById('formStatus').innerHTML = '<span style="color:#2c6e2f;">✨ Thank you! Our team will reach out soon.</span>';
+            document.getElementById('involvementForm').reset();
+            setTimeout(() => document.getElementById('formStatus').innerHTML = '', 3000);
+        });
+    </script>
+</body>
+</html>

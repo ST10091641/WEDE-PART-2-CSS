@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>For The People | Home — Garden Maintenance & Food Justice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --deep-forest: #1E3A2F;
+            --earth: #8B5A2B;
+            --clay: #C77D4A;
+            --sand: #E9DFD3;
+            --cream: #FCF7F0;
+            --olive: #5A7D5C;
+            --shadow-sm: 0 8px 20px rgba(0,0,0,0.05);
+            --shadow-md: 0 12px 28px rgba(0,0,0,0.08);
+            --border-radius-card: 32px;
+            --border-radius-btn: 60px;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--cream);
+            color: #2c2b28;
+            line-height: 1.5;
+        }
+        h1, h2, h3, h4, .logo h2, .navbar a, .btn, .btn-submit, .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+        /* Navigation */
+        .navbar {
+            background: white;
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            width: 100%;
+            padding: 0 32px;
+        }
+        .nav-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        .logo h2 {
+            color: var(--deep-forest);
+            font-size: 1.8rem;
+            letter-spacing: -0.3px;
+        }
+        .logo p {
+            font-size: 0.8rem;
+            color: var(--earth);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        .navbar a {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            text-decoration: none;
+            margin-left: 28px;
+            color: #2d4a3b;
+            transition: all 0.2s ease;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 6px;
+        }
+        .navbar a:hover, .navbar a.active {
+            color: var(--deep-forest);
+            border-bottom-color: var(--deep-forest);
+        }
+        @media (max-width: 750px) {
+            .nav-container { flex-direction: column; gap: 12px; text-align: center; }
+            .navbar a { margin: 0 12px; display: inline-block; }
+        }
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: var(--deep-forest);
+            color: white;
+            border: none;
+            padding: 12px 32px;
+            border-radius: var(--border-radius-btn);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.1s;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .btn:hover {
+            background-color: var(--earth);
+            transform: translateY(-2px);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--deep-forest);
+            color: var(--deep-forest);
+        }
+        .btn-outline:hover {
+            background: var(--deep-forest);
+            color: white;
+        }
+        footer {
+            background: var(--deep-forest);
+            color: #e2dcd0;
+            text-align: center;
+            padding: 28px 20px;
+            margin-top: 3rem;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 0.9rem;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 24px;
+            background: linear-gradient(145deg, #F4EFE6 0%, #faf5ec 100%);
+            border-radius: 72px;
+            margin: 32px 0;
+        }
+        .stats-badge {
+            display: inline-flex;
+            background: var(--sand);
+            padding: 6px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .impact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: center;
+            margin: 64px 0;
+        }
+        .impact-card {
+            text-align: center;
+            flex: 1 1 200px;
+        }
+        .impact-card i {
+            font-size: 3rem;
+            color: var(--deep-forest);
+            margin-bottom: 12px;
+        }
+        .cta-section {
+            background: var(--sand);
+            border-radius: 56px;
+            padding: 40px;
+            margin: 32px 0 56px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>🌱 For The People</h2>
+                <p>Garden Maintenance · Food Justice</p>
+            </div>
+            <div>
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="enquiry.html">Get Involved</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="hero">
+            <span class="stats-badge">
+                <i class="fas fa-leaf"></i> Since 2020 · NPO</span>
+            <h1 style="margin: 24px 0 16px; font-size: 3rem; color: var(--deep-forest);">Growing Food,<br>Growing Hope</h1>
+            <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto 28px;">We transform vacant spaces into thriving edible gardens, providing maintenance and training for urban communities.</p>
+            <a href="enquiry.html" class="btn">🌿 Join the movement</a>
+            <a href="services.html" class="btn" style="background: var(--earth); margin-left: 16px;">Our services</a>
+        </div>
+
+        <div class="impact-grid">
+            <div class="impact-card">
+                <i class="fas fa-people-arrows"></i>
+                <h3>12+ Communities</h3>
+                <p>Active garden hubs</p></div>
+            <div class="impact-card">
+                <i class="fas fa-carrot"></i>
+                <h3>4,200 kg</h3>
+                <p>Fresh produce donated</p></div>
+            <div class="impact-card">
+                <i class="fas fa-chalkboard-user"></i>
+                <h3>80+ Workshops</h3>
+                <p>Free training sessions</p></div>
+        </div>
+
+        <div class="cta-section">
+            <h2><i class="fas fa-hand-holding-heart"></i> Urban gardening is food justice.</h2>
+            <p style="margin: 16px 0;">We believe every person deserves fresh, organic vegetables. Partner with us to grow resilient neighbourhoods.</p>
+            <a href="contact.html" class="btn" style="background: var(--olive);">Get in touch →</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 For The People — Cultivating healthy communities, sustainably.</p>
+        <p style="margin-top: 10px;"><i class="fas fa-envelope"></i> hello@forthepeople.garden | <i class="fas fa-phone-alt"></i> +27 (0) 21 001 2345</p>
+    </footer>
+</body>
+</html>

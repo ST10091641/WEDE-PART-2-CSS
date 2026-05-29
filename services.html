@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>For The People | Garden Maintenance Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --deep-forest: #1E3A2F;
+            --earth: #8B5A2B;
+            --clay: #C77D4A;
+            --sand: #E9DFD3;
+            --cream: #FCF7F0;
+            --shadow-sm: 0 8px 20px rgba(0,0,0,0.05);
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--cream);
+            color: #2c2b28;
+        }
+        h1, h2, h3, .navbar a, .btn {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+        .navbar {
+            background: white;
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0 32px;
+        }
+        .nav-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        .logo h2 {
+            color: var(--deep-forest);
+            font-size: 1.8rem;
+        }
+        .logo p {
+            font-size: 0.8rem;
+            color: var(--earth);
+            font-weight: 600;
+        }
+        .navbar a {
+            font-weight: 600;
+            text-decoration: none;
+            margin-left: 28px;
+            color: #2d4a3b;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 6px;
+        }
+        .navbar a:hover, .navbar a.active {
+            color: var(--deep-forest);
+            border-bottom-color: var(--deep-forest);
+        }
+        @media (max-width: 750px) {
+            .nav-container { flex-direction: column; gap: 12px; text-align: center; }
+            .navbar a { margin: 0 12px; }
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--deep-forest);
+            color: white;
+            padding: 12px 32px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background-color: var(--earth);
+        }
+        .service-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin: 48px 0;
+        }
+        .service-card {
+            background: white;
+            border-radius: 40px;
+            padding: 36px 24px;
+            text-align: center;
+            flex: 1 1 240px;
+            box-shadow: var(--shadow-sm);
+            border-bottom: 4px solid var(--sand);
+        }
+        .service-card i {
+            margin-bottom: 16px;
+        }
+        .cta-box {
+            background: var(--sand);
+            border-radius: 40px;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        footer {
+            background: var(--deep-forest);
+            color: #e2dcd0;
+            text-align: center;
+            padding: 28px 20px;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>🌱 For The People</h2>
+                <p>Garden Maintenance · Food Justice</p>
+            </div>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="enquiry.html">Get Involved</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 style="text-align:center; margin:2rem 0 0.5rem; color:var(--deep-forest);">Our Garden Services</h1>
+        <p style="text-align:center;">Hands-on maintenance, education, and ecological design for urban spaces.</p>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <i class="fas fa-hand-sparkles" style="font-size:2.5rem;color:var(--deep-forest);"></i>
+                <h3>Weeding & Mulching</h3>
+                <p>Organic weed control, moisture retention, and soil enrichment.</p></div>
+            <div class="service-card">
+                <i class="fas fa-seedling" style="font-size:2.5rem;color:var(--deep-forest);"></i>
+                <h3>Compost Setup</h3>
+                <p>We design composting systems that turn waste into black gold.</p></div>
+            <div class="service-card">
+                <i class="fas fa-tint" style="font-size:2.5rem;color:var(--deep-forest);"></i>
+                <h3>Irrigation & Waterwise</h3><p>Drip irrigation installation & rainwater harvesting guidance.</p></div>
+            <div class="service-card"><i class="fas fa-chalkboard-user" style="font-size:2.5rem;color:var(--deep-forest);"></i><h3>Workshops & Training</h3><p>Seasonal planting, soil pH testing, and permaculture basics.</p></div>
+        </div>
+
+        <div class="cta-box">
+            <h3>Community garden transformation?</h3>
+            <a href="enquiry.html" class="btn">Request a free consultation →</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>For The People — Cultivating resilience</p>
+    </footer>
+</body>
+</html>
